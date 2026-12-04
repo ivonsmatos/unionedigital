@@ -6,13 +6,17 @@
 
 A Unione ajuda síndicos e moradores a organizar finanças, comunicação, documentos, votações, acessos e manutenções. A proposta combina processos digitais simples com suporte humano.
 
+No site, a empresa informa 80% de redução de custos e mais de 90 edifícios atendidos.
+
 ## Serviço principal
 
 - Gestão digital para pequenos condomínios
+- Soluções digitais personalizadas para condomínios de 4 a 17 unidades
 - Organização financeira e documental
 - Comunicação com moradores
-- Enquetes e votações
+- Enquetes e votações online
 - Acompanhamento de manutenção
+- Controle de acesso
 - Suporte para síndicos e administradores
 
 ## Público

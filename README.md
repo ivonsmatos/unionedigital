@@ -1,11 +1,12 @@
 # Site Unione Condomínios
 
-Landing page estática, leve e sem formulários, feita para publicação gratuita no Cloudflare Pages.
+Landing page estática, leve e sem formulários, feita para publicação gratuita no Cloudflare Pages. O conteúdo e os ativos visuais foram preservados a partir do site atual da Unione.
 
 ## Estrutura
 
 - `public/index.html`: página principal
 - `public/styles.css`: identidade visual e layout responsivo
+- `public/*.webp` e `public/unione-logo.png`: imagens originais otimizadas
 - `public/robots.txt`, `public/sitemap.xml` e `public/llms.txt`: descoberta e indexação
 - `public/_headers`: segurança e cache
 - `public/_redirects`: remoção de URLs antigas do WordPress
