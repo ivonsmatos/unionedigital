@@ -144,13 +144,14 @@ h3 {
 }
 
 h1 {
-  max-width: 13ch;
+  max-width: 15ch;
   margin-bottom: 1.4rem;
   font-size: clamp(3.1rem, 6.2vw, 5.8rem);
   letter-spacing: -.055em;
 }
 
 h1 em {
+  white-space: nowrap;
   color: #badfd8;
   font-family: Georgia, "Times New Roman", serif;
   font-weight: 400;
@@ -730,6 +731,12 @@ h3 {
     bottom: .75rem;
     left: .75rem;
     justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 em {
+    white-space: normal;
   }
 }
 
